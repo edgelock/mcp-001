@@ -1,0 +1,34 @@
+# Terraform
+infra/terraform.tfvars
+infra/*.tfvars
+!infra/terraform.tfvars.example
+infra/.terraform/
+infra/.terraform.lock.hcl
+infra/*.tfstate
+infra/*.tfstate.backup
+infra/*.tfplan
+ 
+# Node.js
+server/node_modules/
+server/.env
+server/.env.local
+server/npm-debug.log*
+ 
+# Docker
+*.dockerignore
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+ 
+# OS
+.DS_Store
+Thumbs.db
+ 
+# Secrets — never commit these
+*.pem
+*.key
+*.secret
+credentials.json
